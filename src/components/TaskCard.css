@@ -1,0 +1,36 @@
+.task-card {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  cursor: grab;
+}
+
+.task-card:active {
+  cursor: grabbing;
+}
+
+.task-card-title {
+  margin: 0 0 0.5rem 0;
+  color: var(--primary-text-color);
+}
+
+.task-card-description {
+  margin: 0 0 1rem 0;
+  font-size: 0.9rem;
+  color: var(--secondary-text-color);
+}
+
+.task-card-footer {
+  text-align: right;
+}
+
+.task-card-assignee {
+  background-color: var(--background-color);
+  color: var(--accent-color);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}

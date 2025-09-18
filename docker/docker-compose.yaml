@@ -1,0 +1,8 @@
+services:
+  frontend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: task-tracker-frontend
+    ports:
+      - "8080:80"
